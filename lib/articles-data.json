@@ -1,36 +1,39 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "visiting-the-somme-first-timers-guide",
+    "title": "Visiting the Somme: A First-Timer's Battlefield Guide",
+    "date": "2026-12-08",
+    "category": "battlefield-guides",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "somme",
+      "battlefields",
+      "travel guide",
+      "ww1"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
+    "author": "WW1 Battle Tours Guides",
+    "featuredImage": "https://images.unsplash.com/photo-1531583044854-c6b7d8490ecf?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxwb3BwaWVzJTIwZmllbGQlMjBtZW1vcmlhbHxlbnwwfDB8fHwxNzk2OTE3Mzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "How to plan a respectful and rewarding first visit to the Somme battlefields: where to start, what to book, how long to allow, and the sites that stay with you.",
+    "content": "# Visiting the Somme: A First-Timer's Battlefield Guide\n\nThe Somme landscape is quiet now — fields, cemeteries, and villages rebuilt on old names. Walking it well takes a little planning; walking it carelessly wastes what the ground holds. Here's the first-timer's framework.\n\n## Before You Go\n\n- **Base yourself in Arras or Albert.** Arras has the TGV link and a beautiful old centre; Albert sits at the battlefield's heart.\n- **Book the two timed sites ahead**: the Wellington Quarry (Arras) and the Thiepval Memorial centre. Both give structure to the day.\n- **A car transforms the visit.** The sites are scattered across 20km of lanes; cycling works in summer, public transport doesn't.\n- **Hire a guide for day one.** The geography tells the story — and a guide turns woods and field boundaries into events.\n\n## The Shape of a First Day\n\nMorning: **Newfoundland Memorial Park at Beaumont-Hamel** — the preserved trench system is the single most instructive site on the Western Front. The 1st of July 1916 becomes comprehensible standing where it began.\n\nMidday: **Thiepval Memorial** — 72,000 names of the missing, the arch at the centre of the old front. Walk the cemetery behind it; the symmetry of the graves says what numbers can't.\n\nAfternoon: the **Lochnagar Crater** at La Boisselle — the largest surviving mine crater on the Western Front, preserved by volunteers, still exactly the size of the explosion.\n\n## The Sites That Stay With People\n\n- **Ulster Tower** — the Irish connection, and a small museum that punches far above its scale\n- **Delville Wood** — the South African memorial where the trees still carry shrapnel\n- **Mametz** — the Welsh dragon, marking the wood they took and barely survived\n- Any small cemetery at dusk, alone. Everyone who visits has one they can't explain. You'll have yours.\n\n## Practical Notes\n\n- **Two full days minimum** for the Somme alone; the Ypres salient deserves its own trip\n- Memorials and cemeteries are open year-round; visitor centres close in winter — check hours\n- Take water and layers; the plateau is windier than it looks\n- The Last Post at the Menin Gate (Ypres) is every evening at 8pm — if your trip stretches that far, don't miss it\n\n## The Etiquette\n\nTreat cemeteries as what they are. Leave stones, take nothing, keep voices low near visiting families — many are there for a name, not a history lesson. And if you find a regiment or a surname that becomes yours, the CWGC website lets you look them up on the spot. That's usually the moment the visit stops being tourism.\n\n---\n\n*Cover photo: Photo by Derek Mack on Unsplash*",
     "rating": 4.7,
-    "price": "$299",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "best-ww1-museums-france-belgium",
+    "title": "The Best WW1 Museums in France and Belgium",
+    "date": "2026-12-09",
+    "category": "tour-reviews",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "museums",
+      "ww1",
+      "france",
+      "belgium",
+      "review"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "WW1 Battle Tours Guides",
+    "featuredImage": "https://images.unsplash.com/photo-1588421064832-1a96b3fadc54?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxwb3BwaWVzJTIwZmllbGQlMjBtZW1vcmlhbHxlbnwwfDB8fHwxNzk2OTE3Mzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "From the underground quarry museum at Arras to Flanders Fields in Ypres: the museums worth planning around, what each does uniquely, and how to combine them.",
+    "content": "# The Best WW1 Museums in France and Belgium\n\nYou could fill a week with Western Front museums; most visits have room for three or four. These are the ones worth planning around — and what makes each irreplaceable.\n\n## The Essential Four\n\n| Museum | Location | What it does that nowhere else does |\n|---|---|---|\n| **Flanders Fields Museum** | Ypres, Belgium | The best all-round narrative museum — the war through the people who lived it |\n| **Wellington Quarry** | Arras, France | Descends into the actual tunnels New Zealand miners dug beneath the German lines |\n| **Historial de la Grande Guerre** | Péronne, France | The war's culture and mindset — the best museum for the *why* |\n| **Thiepval Visitor Centre** | Thiepval, France | The missing of the Somme, 72,000 names, a context |\n| **In Flanders Fields + the Menin Gate** | Ypres | Together they're the reason the town anchors any trip |\n\n## What Each Is Actually Like\n\n**Flanders Fields Museum** (Ypres): modern, human-scaled, and genuinely moving. Personal story cards guide you through; the belfry tower gives the town and its rebuilt-again-again skyline context. Book the first slot of the day — the middle hours get crowded with groups.\n\n**Wellington Quarry** (Arras): the best \"you are there\" experience on the front. The guided tour goes 20 metres down into tunnels where 24,000 soldiers waited for the 1917 surprise attack. Tours run on timed slots — book ahead, and Arras itself deserves the half-day around it.\n\n**Historial (Péronne)**: the thinker's museum. Uniforms laid flat in pits, artefacts arranged by idea, and the clearest presentation anywhere of how 1914's *ideas* produced 1916's battles. If one museum explains the war's madness, it's this.\n\n**Thiepval Centre**: small, free, and the necessary companion to the memorial arch outside. Watch the film, then walk the name panels. The dates tell the story — entire months consumed for single kilometres of ground.\n\n## The Combinations That Work\n\n- **Ypres long weekend:** Flanders Fields Museum + Tyne Cot + Langemark + Menin Gate Last Post (8pm, every evening, every day, since 1928 — the last fact is the exhibit)\n- **Arras + Somme two days:** Wellington Quarry morning → Newfoundland Park → Thiepval → any cemetery at dusk\n- **The complete five days:** Ypres → drive the front south → Arras → Somme, the war's geography readable by car windscreen\n\n## Practical Truths\n\n- The big museums have excellent cafés; the small ones have none — lunch around them, not in them\n- Winter hours are reduced everywhere; the memorials and cemeteries never close\n- The best museum on the front is the front itself — these five are the lenses that make the landscape legible afterwards\n\nGive each museum its unhurried morning, then take what you learned out into the fields. That's the sequence the designers intended, and it works.\n\n---\n\n*Cover photo: Photo by Edgar Laureano on Unsplash*",
+    "rating": 4.6,
     "pinned": false
   }
 ]
