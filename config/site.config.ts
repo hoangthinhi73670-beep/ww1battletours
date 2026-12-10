@@ -1,0 +1,36 @@
+/**
+ * 网站配置（由 new-site.mjs 生成，可随时手动调整）
+ */
+
+import { SiteConfig } from '@/types/article';
+
+export const siteConfig: SiteConfig = {
+  name: 'WW1 Battle Tours',
+
+  description: 'WWI battlefield travel guides, museum reviews and history explainers from WW1 Battle Tours.',
+
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://ww1battletours.co.uk',
+
+  contactEmail: 'contact@example.com',
+
+  categories: [
+    {
+      id: 'category-1',
+      name: 'Battlefield Guides',
+      slug: 'battlefield-guides',
+      description: 'Battlefield Guides articles and buying advice',
+    },
+    {
+      id: 'category-2',
+      name: 'Tour & Museum Reviews',
+      slug: 'tour-reviews',
+      description: 'Tour & Museum Reviews articles and buying advice',
+    },
+    {
+      id: 'category-3',
+      name: 'History Guides',
+      slug: 'history-guides',
+      description: 'History Guides articles and buying advice',
+    },
+  ],
+};
