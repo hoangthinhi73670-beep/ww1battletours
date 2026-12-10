@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'history-guides',
       description: 'History Guides articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Memorial Guides',
+      slug: 'memorial-guides',
+      description: 'Memorial Guides articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'WW1 Books & Media',
+      slug: 'ww1-books',
+      description: 'WW1 Books & Media articles and buying advice',
+    },
   ],
 };
 

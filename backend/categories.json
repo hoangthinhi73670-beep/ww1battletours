@@ -33,5 +33,27 @@
       "ww1 uniforms and kit guide",
       "researching ww1 family history"
     ]
+  },
+  {
+    "slug": "memorial-guides",
+    "name": "Memorial Guides",
+    "keywords": [
+      "cwgc cemeteries guide",
+      "memorial etiquette guide",
+      "thiepval memorial guide",
+      "menin gate guide",
+      "war graves visiting guide"
+    ]
+  },
+  {
+    "slug": "ww1-books",
+    "name": "WW1 Books & Media",
+    "keywords": [
+      "best ww1 books",
+      "ww1 memoirs guide",
+      "ww1 documentaries guide",
+      "ww1 novels list",
+      "ww1 podcasts guide"
+    ]
   }
 ]
