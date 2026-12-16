@@ -7,7 +7,7 @@ author: "WW1 Battle Tours Guides"
 date: "2026-12-08"
 tags: ["somme", "battlefields", "travel guide", "ww1"]
 rating: 4.7
-featuredImage: "https://images.unsplash.com/photo-1531583044854-c6b7d8490ecf?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxwb3BwaWVzJTIwZmllbGQlMjBtZW1vcmlhbHxlbnwwfDB8fHwxNzk2OTE3Mzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/battlefield-guides/seed_7b8bc3bb69.jpg"
 pinned: true
 ---
 

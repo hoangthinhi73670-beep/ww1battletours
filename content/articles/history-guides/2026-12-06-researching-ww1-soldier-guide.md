@@ -6,7 +6,7 @@ category: "history-guides"
 author: "WW1 Battle Tours Guides"
 date: "2026-12-06"
 tags: ["genealogy", "research", "archives", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1652987435882-209e1f4ee9f1?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHx3YXIlMjBtZW1vcmlhbCUyMGZyYW5jZXxlbnwwfDB8fHwxNzk2OTE5MDI3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/history-guides/seed_93d3e2caa6.jpg"
 ---
 
 # Researching a WW1 Soldier: The Free Archive Trail

@@ -7,7 +7,7 @@ author: "WW1 Battle Tours Guides"
 date: "2026-12-02"
 tags: ["books", "history", "reading list"]
 rating: 4.5
-featuredImage: "https://images.unsplash.com/photo-1573826098317-b76d8ebdf1ef?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3YXIlMjBjZW1ldGVyeSUyMGdyYXZlc3xlbnwwfDB8fHwxNzk2OTIxOTI2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/ww1-books/seed_46626da431.jpg"
 ---
 
 # Five Books That Explain WW1

@@ -7,7 +7,7 @@ author: "WW1 Battle Tours Guides"
 date: "2026-12-03"
 tags: ["ypres", "salient", "belgium", "guide"]
 rating: 4.7
-featuredImage: "https://images.unsplash.com/photo-1603455069902-4de82efe944e?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3YXIlMjBtZW1vcmlhbCUyMGZyYW5jZXxlbnwwfDB8fHwxNzk2OTE5MDI3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/battlefield-guides/seed_ecdbacb935.jpg"
 ---
 
 # Ypres and the Salient: A Complete Guide

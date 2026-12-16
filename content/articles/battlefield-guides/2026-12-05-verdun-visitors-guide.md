@@ -7,7 +7,7 @@ author: "WW1 Battle Tours Guides"
 date: "2026-12-05"
 tags: ["verdun", "france", "guide", "ww1"]
 rating: 4.6
-featuredImage: "https://images.unsplash.com/photo-1593517633112-cb742be2a686?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHx3YXIlMjBtZW1vcmlhbCUyMGZyYW5jZXxlbnwwfDB8fHwxNzk2OTE5MDI3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/battlefield-guides/seed_48cc4cc23d.jpg"
 ---
 
 # Verdun: The Longest Battle, A Visitor's Guide

@@ -7,7 +7,7 @@ author: "WW1 Battle Tours Guides"
 date: "2026-12-01"
 tags: ["cwgc", "cemeteries", "guide"]
 rating: 4.6
-featuredImage: "https://images.unsplash.com/photo-1418489614040-ee0ac582072e?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3YXIlMjBjZW1ldGVyeSUyMGdyYXZlc3xlbnwwfDB8fHwxNzk2OTIxOTI2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/memorial-guides/seed_b380ab1ca5.jpg"
 ---
 
 # The CWGC Cemeteries: A Visitor's Guide

@@ -7,7 +7,7 @@ author: "WW1 Battle Tours Guides"
 date: "2026-12-09"
 tags: ["museums", "ww1", "france", "belgium", "review"]
 rating: 4.6
-featuredImage: "https://images.unsplash.com/photo-1588421064832-1a96b3fadc54?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxwb3BwaWVzJTIwZmllbGQlMjBtZW1vcmlhbHxlbnwwfDB8fHwxNzk2OTE3Mzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/tour-reviews/seed_c84ca1f0ec.jpg"
 ---
 
 # The Best WW1 Museums in France and Belgium
